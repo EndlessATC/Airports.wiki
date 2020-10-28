@@ -5,4 +5,4 @@ Initial needs are:
 * Development tips - How to translate a VATSIM chart into an EndlessATC .txt.
 * Gameplay tips - How to maximize your score. How to handle more advanced simulations, such as parallel approaches and STAR.
 * Advanced tips - For example, how to find and translate navigation charts.
-* Testing advice - How to manage multiple versions of the same file, as well as what to check for when reviewing new airports.
+* [Testing advice](https://github.com/AdamJCavanaugh/EndlessATCAirports/wiki/Testing-Airports) - How to manage multiple versions of the same file, as well as what to check for when reviewing new airports.
