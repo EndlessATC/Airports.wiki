@@ -13,7 +13,7 @@ Please consider first completely finishing the main airport before adding second
 4. Does the airport have the correct ICAO code? Does it end with .txt?
 5. Is there a properly-named <ICAO>_readme.txt in the same folder?
 
-## Main `[airport]'
+## Main `[airport]`
 1. Does the airport graphically match the provided charts?
 2. Do the entry points match with TMA entry points (usually the end point of STARs on charts)?
 3. Are there appropriate '[configurations]' blocks?
