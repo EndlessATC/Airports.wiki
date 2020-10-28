@@ -1,24 +1,35 @@
 Some initial ideas on how to test airports, along with a resultant grade, which can determine whether or not a PR is completed:
 
-Scoring: Any review starts at 0 points. Add or remove points at each step and check the table at the end for a score and grade.
-1. Does the airport load? If it's doesn't, stop testing.
-1. Does the airport load without any error messages? +0
-1. Is the airport in the correct folder? +0
-1. Does the airport have the correct ICAO code? Does it end with .txt? +0
-1. Is there a properly-named <ICAO>_readme.txt in the same folder? +5
-1. Does the airport graphically match the provided charts? +10
-1. Are there appropriate '[configurations]' blocks? +5
-1. Are the `airlines` region-specific? +5
-1. Are the `sids` customized for the region? +5
-1. Are `approach` and `transition` blocks utilized for appropriate STAR routes? +10
-1. Does `[airport1]` match provided charts perfectly, as inside the game's [limitations](https://github.com/AdamJCavanaugh/EndlessATCAirports/wiki/Limitations)? +10
-1. Do any secondary `[airport]`s match those charts? +5
+Scoring: These questions function as a checklist. 
+The aim should be to bring any releases to tick all boxes. 
+Boxes 1-4 and ideally 5 in the "Basic Functionality" section should be checked before pushing.
+For each airport sections there is a basic build-up of functionality.
+Please consider first completely finishing the main airport before adding secondary airports.
 
-Maximum available points: 55
-Grade scale:
-* F - 0-15 Generally, the airport has major errors that need immediate fixing
-* D - 20-25 The airport is an improvement over the auto-generated one
-* C - 30-35 The airport is somewhat realistic, but a little more work could go a long way
-* B - 40-45 The airport is well done and it's clear extra effort has been put forth
-* A - 50 All that remains is minor polishing work
-* A+ - 55 No further improvements can be made without game engine updates.
+## Basic Functionality
+1. Does the airport load? If it's doesn't, stop testing.
+2. Does the airport load without any error messages?
+3. Is the airport in the correct folder?
+4. Does the airport have the correct ICAO code? Does it end with .txt?
+5. Is there a properly-named <ICAO>_readme.txt in the same folder?
+
+## Main Airport
+1. Does the airport graphically match the provided charts?
+2. Do the entry points match with TMA entry points (usually the end point of STAR's on charts)?
+3. Are there appropriate '[configurations]' blocks?
+4. Do the `[departure]` blocks match the relevant charts?
+5. Are the `[airlines]` airport specific?
+If the airport utilizes approach transitions:
+6. Do the `[approach]`/`[transition]` blocks match the relevant charts?
+7. Does `[airport1]` match provided charts perfectly, as inside the game's [limitations](https://github.com/AdamJCavanaugh/EndlessATCAirports/wiki/Limitations)?
+
+## Secondary `[airport]`
+1. Does the airport graphically match the provided charts?
+2. Do the entry points match with TMA entry points (usually the end point of STAR's on charts)?
+3. Are there appropriate `[configurations]` blocks?
+4. Do the `[configuarion]` not conflict with the main airport?
+5. Do the `[departure]` blocks match the relevant charts?
+6. Are the `airlines` airport specific?
+If the airport utilizes approach transitions:
+7. Do the approach/transition blocks match the relevant charts?
+8. Does `[airportX]` match provided charts perfectly, as inside the game's [limitations](https://github.com/AdamJCavanaugh/EndlessATCAirports/wiki/Limitations)?
