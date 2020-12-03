@@ -4,3 +4,4 @@ While startgrid and the custom airport developers have made efforts to ensure th
 * `[approach]` elements aren't loaded for secondary airports. One must use a `[transition]` element.
 * There is a maximum of 24 `[approach]` and `[transition]` elements (total/combined).
 * It is unknown if `[approach]` and `[transition]` elements can overlap numbers. Developers are advised to avoid utilizing the same number for different `[approach]` and `[transition]` elements.
+* The maximum offset for the localiser is 10 degrees
